@@ -25,5 +25,5 @@ I write about .NET Core, software architecture and databases at [sayyedulawwab.c
 
 - **Backend & architecture:** C#, .NET Core, REST APIs, Clean Architecture, Vertical Slice Architecture, CQRS, DDD, Modular Monolith, xUnit
 - **Data:** SQL Server, PostgreSQL, EF Core, Dapper, MongoDB, Redis
-- **Distributed systems:** Microservices, RabbitMQ, MassTransit, NServiceBus, API gateways (YARP, Ocelot)
+- **Distributed systems:** Microservices, RabbitMQ, MassTransit, API gateways (YARP, Ocelot)
 - **Delivery & observability:** Azure DevOps CI/CD, Docker, OpenTelemetry, Grafana, Prometheus, Loki, Tempo
