@@ -8,7 +8,7 @@ I design and build backend systems: the architecture, the APIs, the data models,
 
 ## What I work on
 
-- **Now:** Senior Programmer at Epyllion Group, building an HRMS and enterprise business platform from the ground up in .NET Core with Clean Architecture, CQRS and DDD. I designed its approval engine (multi-step, parallel and dependency-based approvals), its role-based access control and hierarchy-based data permissions, an Outbox-based notification system for email and in-app messages, and its recruitment module from vacancy to onboarding, and planned and carried out the move of its API and web apps from IIS on Windows Server to Docker on Ubuntu with Azure DevOps YAML pipelines.
+- **Now:** Senior Programmer at Epyllion Group, building an HRMS and enterprise business platform from the ground up in .NET Core with Clean Architecture, CQRS and DDD. I designed its approval engine (multi-step, parallel and dependency-based approvals), its role-based access control and hierarchy-based data permissions, an Outbox-based notification system for email and in-app messages, and its recruitment module from vacancy to onboarding, and planned and carried out the move of its API and web apps from IIS on Windows to Docker on Linux with Azure DevOps YAML pipelines.
 - **Before:** .NET Core microservices for a UK e-commerce platform of 30+ services at EchoLogyx Ltd, and legacy modernisation to .NET Core Web APIs plus payment flows at Bdjobs.com.
 
 ## Featured projects
